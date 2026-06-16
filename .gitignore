@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+__MACOSX/
+
+# Playwright MCP temp
+.playwright-mcp/
+
+# Secrets & config
+.env
+*.secret
+.skills_store_lock.json
+/skills/
+
+# User data directories (not part of the open source project)
+/raw/
+/knowledge/
+/outputs/
+/inspection/
+/AGENTS.md
+
+# User personal files
+示例/
+Agent岗位AI面试题整理.md
+AI知识.md
+test-mcp-note.md
+什么是MCP.md
+复合工程使用教程.md
+用 AI 搭一套会复利的知识系统【数字游牧人懒人包】.md
+
+# Third-party skills (install separately, see README)
+.claude/skills/drawio-diagram/
+.claude/skills/ljg-card/
+.claude/skills/youtube-transcript/
+.claude/skills/llm-ingest/
+
+# OS
+.DS_Store
+Thumbs.db
