@@ -2,6 +2,21 @@
 
 > 别只让 AI 生成一次性结果。让 AI 帮你搭一个能持续积累、能修正、能输出、能自检的复利系统。
 
+## English Introduction
+
+**Compound Engineering** is an AI-powered personal knowledge management methodology and Claude Code Skill. Instead of asking AI to generate one-shot results, it builds a system that accumulates, self-corrects, outputs, and self-audits through a four-step loop:
+
+```
+Ingest → Digest → Output → Inspect
+```
+
+Every interaction strengthens the system. Today's work becomes tomorrow's foundation.
+
+- **Zero external dependencies** — pure Markdown + Claude Code Skill
+- **File-first** — all assets are plain Markdown, never locked into a single app
+- **Incremental** — only processes new or changed content, never rebuilds the entire system
+- **Self-auditing** — periodic structural health checks without auto-modifying your content
+
 ## 这是什么
 
 Compound Engineering 是一套 **AI 驱动的个人知识管理方法论 + Claude Code Skill**。
@@ -17,7 +32,7 @@ Compound Engineering 是一套 **AI 驱动的个人知识管理方法论 + Claud
 ### 1. 克隆本项目
 
 ```bash
-git clone https://github.com/<your-org>/knowledge-compound-engineering ~/knowledge-compound-engineering
+git clone https://github.com/junrumeng/knowledge-compound-engineering ~/knowledge-compound-engineering
 ```
 
 ### 2. 初始化你的知识库
@@ -92,10 +107,14 @@ knowledge-compound-engineering/
 
 本系统零外部服务依赖。可选配套 Skills（按需安装）：
 
-| Skill | 用途 |
-|-------|------|
-| [youtube-transcript](https://github.com/badlogic/pi-skills) | 摄取 YouTube 视频字幕 |
-| [ljg-card](https://github.com/lijigang/ljg-skills) | 生成知识卡片/长图 |
+| Skill | 用途 | 来源 |
+|-------|------|------|
+| [youtube-transcript](https://github.com/badlogic/pi-skills) | 摄取 YouTube 视频字幕 | badlogic/pi-skills |
+| [ljg-card](https://github.com/lijigang/ljg-skills) | 生成知识卡片、长图、信息图 | lijigang/ljg-skills |
+| [drawio-diagram](https://github.com/nicepkg/drawio-diagram) | 生成线框图、流程图、架构图 | nicepkg/drawio-diagram |
+| [llm-ingest](https://github.com/example/llm-ingest) | Karpathy 风格 Wiki 摄取编译 | 飞书文档附件 |
+
+> 以上 skill 需自行下载到 `.claude/skills/` 目录。`knowledge-loop` 工作流会自动引用它们。
 
 ## 许可证
 
