@@ -1,41 +1,39 @@
-# Compound Engineering — 会复利的知识系统
+<p align="center">
+  <strong>🌐 Language:</strong>
+  <a href="README.md">English</a> ·
+  <a href="README.zh.md">中文</a>
+</p>
 
-> 别只让 AI 生成一次性结果。让 AI 帮你搭一个能持续积累、能修正、能输出、能自检的复利系统。
+---
 
-## English Introduction
+# Knowledge Compound Engineering — AI-Powered Knowledge System
 
-**Compound Engineering** is an AI-powered personal knowledge management methodology and Claude Code Skill. Instead of asking AI to generate one-shot results, it builds a system that accumulates, self-corrects, outputs, and self-audits through a four-step loop:
+> Don't just let AI generate one-shot results. Let AI build you a system that accumulates, corrects itself, produces output, and audits itself — interest-bearing knowledge.
+
+## What This Is
+
+Compound Engineering is an **AI-powered personal knowledge management methodology + Claude Code Skill**.
+
+Inspired by [Andrej Karpathy's LLM Wiki](https://x.com/karpathy/status/1909034003289653500) and the [Digital Nomad's Compound Engineering Practice](https://lcnaoyjp4e3z.feishu.cn/docx/LpbXdRfevoE2c0xfoLWcEY2an7b), it follows a four-step loop:
 
 ```
 Ingest → Digest → Output → Inspect
 ```
 
-Every interaction strengthens the system. Today's work becomes tomorrow's foundation.
-
 - **Zero external dependencies** — pure Markdown + Claude Code Skill
 - **File-first** — all assets are plain Markdown, never locked into a single app
-- **Incremental** — only processes new or changed content, never rebuilds the entire system
+- **Incremental** — only processes new or changed content
 - **Self-auditing** — periodic structural health checks without auto-modifying your content
 
-## 这是什么
+## Quick Start
 
-Compound Engineering 是一套 **AI 驱动的个人知识管理方法论 + Claude Code Skill**。
-
-核心理念来自 [Andrej Karpathy 的 LLM Wiki](https://x.com/karpathy/status/1909034003289653500) 和[数字游牧人的复合工程实践](https://lcnaoyjp4e3z.feishu.cn/docx/LpbXdRfevoE2c0xfoLWcEY2an7b)。它的工作流是四步闭环：
-
-```
-摄取 → 消化 → 输出 → 巡检
-```
-
-## 快速开始
-
-### 1. 克隆本项目
+### 1. Clone
 
 ```bash
 git clone https://github.com/junrumeng/knowledge-compound-engineering ~/knowledge-compound-engineering
 ```
 
-### 2. 初始化你的知识库
+### 2. Initialize your knowledge base
 
 ```bash
 mkdir ~/my-knowledge-base
@@ -44,78 +42,84 @@ cp -r ~/knowledge-compound-engineering/.claude ~/my-knowledge-base/
 cd ~/my-knowledge-base
 ```
 
-### 3. 跑通最小闭环
+### 3. Run the minimal loop
 
-在 Claude Code 中：
+In Claude Code:
 
 ```
-请用 knowledge-loop 整理这篇文章：[你的文章链接或文件]
+Process this article with knowledge-loop: [url or file path]
 ```
 
-完成后你会看到 `raw/` `knowledge/` `outputs/` `inspection/` 四个目录下各生成对应文件。
+You'll see files generated under `raw/` `knowledge/` `outputs/` and `inspection/`.
 
-## 目录结构
+## Directory Structure
 
 ```
 knowledge-compound-engineering/
   README.md
+  README.zh.md
   LICENSE
   CONTRIBUTING.md
 
   .claude/
     skills/
       knowledge-loop/
-        SKILL.md              ← 核心 Skill
+        SKILL.md              ← Core Skill
 
-  template/                   ← 空模板，复制到你的工作目录
+  template/                   ← Empty template — copy to start
     raw/2026/
     knowledge/{summaries,concepts,topics,index.md}
     outputs/{memo,article,infographic,social,pdf,ppt,qa}
     inspection/
     AGENTS.md
 
-  examples/                   ← 完整示例：MCP 学习笔记
+  examples/                   ← Full example: MCP learning notes
     raw/2026/06/2026-06-13-what-is-mcp.md
     knowledge/{summaries,concepts,topics,index.md}
     outputs/memo/
     inspection/
 
   docs/
-    方法论.md
-    使用教程.md
-    四步闭环详解.md
+    methodology.md
+    usage-guide.md
+    four-step-loop.md
 ```
 
-## 四步闭环
+## The Four Steps
 
-| 步骤 | 做什么 | 产出 |
-|------|--------|------|
-| **摄取** | 把外部内容转为标准化 Markdown | `raw/YYYY/MM/slug.md` |
-| **消化** | 抽取概念、组织主题、更新索引 | `knowledge/{summaries,concepts,topics,index.md}` |
-| **输出** | 基于知识层生成交付物 | `outputs/{memo,article,infographic,...}` |
-| **巡检** | 审计结构问题 | `inspection/` |
+| Step | Action | Output |
+|------|--------|--------|
+| **Ingest** | Normalize external content to Markdown | `raw/YYYY/MM/slug.md` |
+| **Digest** | Extract concepts, organize topics, update index | `knowledge/{summaries,concepts,topics,index.md}` |
+| **Output** | Generate deliverables from the knowledge layer | `outputs/{memo,article,infographic,...}` |
+| **Inspect** | Audit structural health | `inspection/` |
 
-## 关键原则
+## Key Principles
 
-- **文件优先**：所有产物落 Markdown，不锁在单个应用里
-- **增量更新**：只处理新增，不全量重建
-- **Atomic Notes**：每条笔记只表达一个独立知识单元
-- **不静默覆盖**：发现冲突时标记，不偷偷改
-- **巡检只报告**：默认不自动修复
+- **File-first** — everything lands as plain Markdown, never locked in proprietary apps
+- **Incremental** — process only what's new, never rebuild the entire system
+- **Atomic Notes** — each note expresses exactly one knowledge unit
+- **Never silently overwrite** — mark conflicts explicitly
+- **Inspect is read-only** — reports only, no auto-fix by default
 
-## 依赖
+## Dependencies
 
-本系统零外部服务依赖。可选配套 Skills（按需安装）：
+Zero external service dependencies. Optional companion Skills (install as needed):
 
-| Skill | 用途 | 来源 |
-|-------|------|------|
-| [youtube-transcript](https://github.com/badlogic/pi-skills) | 摄取 YouTube 视频字幕 | badlogic/pi-skills |
-| [ljg-card](https://github.com/lijigang/ljg-skills) | 生成知识卡片、长图、信息图 | lijigang/ljg-skills |
-| [drawio-diagram](https://github.com/nicepkg/drawio-diagram) | 生成线框图、流程图、架构图 | nicepkg/drawio-diagram |
-| [llm-ingest](https://github.com/example/llm-ingest) | Karpathy 风格 Wiki 摄取编译 | 飞书文档附件 |
+| Skill | Purpose | Source |
+|-------|---------|--------|
+| [youtube-transcript](https://github.com/badlogic/pi-skills) | Extract YouTube video transcripts | badlogic/pi-skills |
+| [ljg-card](https://github.com/lijigang/ljg-skills) | Generate knowledge cards, infographics | lijigang/ljg-skills |
+| [drawio-diagram](https://github.com/nicepkg/drawio-diagram) | Generate wireframes, flowcharts | nicepkg/drawio-diagram |
+| [llm-ingest](https://github.com/example/llm-ingest) | Karpathy-style Wiki ingestion & compilation | Feishu attachment |
 
-> 以上 skill 需自行下载到 `.claude/skills/` 目录。`knowledge-loop` 工作流会自动引用它们。
+> Install skills to `.claude/skills/`. The `knowledge-loop` workflow references them automatically.
 
-## 许可证
+## About
+
+- **GitHub**: [junrumeng](https://github.com/junrumeng)
+- **Topics**: AI application development, knowledge management, Claude Code Skills
+
+## License
 
 MIT
